@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demonstration of HTML5 content elements and accessible forms">
+    <title>HTML5 Content & Forms Mastery</title>
+</head>
+<body>
+    <header>
+        <h1>HTML5 Content & Forms Demonstration</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#content-elements">Content Elements</a></li>
+                <li><a href="#registration-form">Registration Form</a></li>
+       </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="content-elements">
+            <h2>Content Elements Demonstration</h2>
+            
+            <article>
+                <h3>Lists in HTML5</h3>
+                
+                <h4>Unordered List (Features)</h4>
+                <ul>
+                    <li>Semantic HTML5 elements</li>
+                    <li>Accessible forms</li>
+                    <li>Native validation</li>
+                    <li>Responsive design</li>
+                </ul>
+                
+                <h4>Ordered List (Steps)</h4>
+                <ol>
+                    <li>Review requirements</li>
+                    <li>Plan structure</li>
+                    <li>Implement semantic markup</li>
+                    <li>Test accessibility</li>
+                </ol>
+                
+                <h4>Description List (Terminology)</h4>
+                <dl>
+                    <dt>HTML5</dt>
+                    <dd>The latest version of HyperText Markup Language</dd>
+                    
+                    <dt>ARIA</dt>
+                    <dd>Accessible Rich Internet Applications for enhanced accessibility</dd>
+                    
+                    <dt>WCAG</dt>
+                    <dd>Web Content Accessibility Guidelines</dd>
+                </dl>
+            </article>
+            
+            <article>
+                <h3>Tables in HTML5</h3>
+                <table>
+                    <caption>Course Schedule</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">Topic</th>
+                            <th scope="col">Instructor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Monday</th>
+                            <td>9:00-11:00</td>
+                            <td>HTML5 Basics</td>
+                            <td>Dr. Smith</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Wednesday</th>
+                            <td>9:00-11:00</td>
+                            <td>CSS Fundamentals</td>
+                            <td>Prof. Johnson</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Friday</th>
+                            <td>9:00-11:00</td>
+                            <td>JavaScript Intro</td>
+                            <td>Dr. Williams</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">All sessions include hands-on practice</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </article>
+            
+            <article>
+                <h3>Media Elements</h3>
+                
+                <figure>
+                    <img src="https://via.placeholder.com/400x300" alt="Placeholder image demonstrating responsive design principles" width="400" height="300">
+                    <figcaption>Example of responsive web design principles</figcaption>
+                </figure>
+                
+                <h4>Audio Example</h4>
+                <audio controls>
+                    <source src="audio-sample.mp3" type="audio/mpeg">
+                    <source src="audio-sample.ogg" type="audio/ogg">
+                    Your browser does not support the audio element.
+                </audio>
+                
+                <h4>Video Example</h4>
+                <video controls width="400" poster="video-poster.jpg">
+                    <source src="video-sample.mp4" type="video/mp4">
+                    <source src="video-sample.webm" type="video/webm">
+                    <track kind="captions" src="captions.vtt" srclang="en" label="English">
+                    Your browser does not support the video tag.
+                </video>
+            </article>
+        </section>
+
+        <section id="registration-form">
+            <h2>Registration Form</h2>
+            <form id="user-registration" method="post" novalidate>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    
+                    <div>
+                        <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="full-name" name="full-name" required minlength="2" maxlength="100" 
+                               placeholder="First and Last Name" autocomplete="name">
+                        <small>Required field (2-100 characters)</small>
+                    </div>
+                    
+                    <div>
+                        <label for="email">Email <span aria-hidden="true">*</span></label>
+                        <input type="email" id="email" name="email" required 
+                               placeholder="your.email@example.com" autocomplete="email">
+                        <small>Required valid email address</small>
+                    </div>
+                    
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" pattern="[\d\s\-]+" 
+                               placeholder="123-456-7890" autocomplete="tel">
+                        <small>Digits, spaces, and hyphens only</small>
+                    </div>
+                    
+                    <div>
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" min="1900-01-01" max="2025-01-01">
+                    </div>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Account Details</legend>
+                    
+                    <div>
+                        <label for="username">Username <span aria-hidden="true">*</span></label>
+                        <input type="text" id="username" name="username" required minlength="4" maxlength="20" 
+                               placeholder="4-20 characters" pattern="[a-zA-Z0-9]+" autocomplete="username">
+                        <small>Required (letters and numbers only, no spaces)</small>
+                    </div>
+                    
+                    <div>
+                        <label for="password">Password <span aria-hidden="true">*</span></label>
+                        <input type="password" id="password" name="password" required minlength="8" 
+                               autocomplete="new-password">
+                        <small>Minimum 8 characters</small>
+                    </div>
+                    
+                    <div>
+                        <label for="confirm-password">Confirm Password <span aria-hidden="true">*</span></label>
+                        <input type="password" id="confirm-password" name="confirm-password" required 
+                               autocomplete="new-password">
+                    </div>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    
+                    <div>
+                        <label for="bio">Short Biography</label>
+                        <textarea id="bio" name="bio" rows="4" maxlength="500" 
+                                  placeholder="Tell us about yourself (max 500 characters)"></textarea>
+                    </div>
+                    
+                    <div>
+                        <label for="website">Website</label>
+                        <input type="url" id="website" name="website" placeholder="https://example.com">
+                    </div>
+                    
+                    <div>
+                        <label for="country">Country</label>
+                        <select id="country" name="country" required>
+                            <option value="" selected disabled>Select your country</option>
+                            <option value="US">United States</option>
+                            <option value="CA">Canada</option>
+                            <option value="UK">United Kingdom</option>
+                            <option value="AU">Australia</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label>Preferred Contact Method</label>
+                        <ul style="list-style: none; padding: 0;">
+                            <li>
+                                <input type="radio" id="contact-email" name="contact-method" value="email" checked>
+                                <label for="contact-email">Email</label>
+                            </li>
+                            <li>
+                                <input type="radio" id="contact-phone" name="contact-method" value="phone">
+                                <label for="contact-phone">Phone</label>
+                            </li>
+                            <li>
+                                <input type="radio" id="contact-none" name="contact-method" value="none">
+                                <label for="contact-none">No preference</label>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <label>Interests (Select all that apply)</label>
+                    
+                    </div>
+                    
+                    <div>
+                        <label for="experience">Experience Level</label>
+                        <input type="range" id="experience" name="experience" min="1" max="10" value="5">
+                        <output for="experience">5</output>
+                    </div>
+                </fieldset>
+                
+                <div>
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe" checked>
+                        Subscribe to newsletter
+                    </label>
+                </div>
+                
+                <div>
+                    <button type="submit">Register</button>
+                    <button type="reset">Reset Form</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 HTML5 Content & Forms Demonstration. All rights reserved.</p>
+        <address>
+            Contact: <a href="mailto:info@example.com">info@example.com</a>
+        </address>
+    </footer>
+</body>
+</html>
